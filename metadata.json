@@ -1,0 +1,6 @@
+{
+  "name": "Glenwell Ltd Corporate Website",
+  "description": "Professional corporate website for Glenwell Ltd, a technology, data, and information management solutions company specializing in field-based digital systems for development and humanitarian organizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
